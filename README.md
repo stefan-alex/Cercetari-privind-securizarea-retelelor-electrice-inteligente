@@ -1,2 +1,2 @@
 # Cercetari-privind-securizarea-retelelor-electrice-inteligente
-Obiectivul lucrarii il constituie dezvoltarea unui cadru comprehensiv de securitate cibernetica pentru retelele electrice inteligente, care sa adreseze vulnerabilitatile existente, să previna potentialele atacuri si să asigure continuitatea si integritatea serviciilor energetice în fata amenințărilor informatice emergente.
+Lucrarea urmărește dezvoltarea unui cadru de securitate cibernetică pentru rețelele electrice inteligente, care să reducă vulnerabilitățile, să prevină atacurile și să asigure continuitatea serviciilor energetice. Digitalizarea rețelelor le expune la atacuri cu impact major asupra alimentării, economiei și securității naționale.
